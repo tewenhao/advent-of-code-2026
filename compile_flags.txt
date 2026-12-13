@@ -1,0 +1,9 @@
+-isystem
+lib
+-iquote
+lib/mine
+-Wall
+-Wextra
+-Wpedantic
+-Wshadow
+-Wconversion
